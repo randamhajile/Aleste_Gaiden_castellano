@@ -52,6 +52,6 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 ## Créditos
 
 * **Juego original:** アレスタ外伝, Compile, 1989.
-* **Traducción e ingeniería inversa:** Claude.
+* **Traducción e ingeniería inversa:** Claude (IA).
 * **Dirección de la traducción, revisión y edición:** randamhajile.
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
