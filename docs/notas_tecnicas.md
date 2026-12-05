@@ -1,4 +1,4 @@
-# Aleste Gaiden (MSX2, Compile 1989): notas técnicas de la traducción al castellano
+# Notas técnicas de la traducción al castellano
 
 Estas notas describen cómo está hecho el juego por dentro y qué se ha cambiado para traducirlo. Todas las direcciones están en hexadecimal.
 
