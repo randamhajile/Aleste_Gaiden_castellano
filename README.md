@@ -8,10 +8,6 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 | ![Pantalla de título](images/captura1.png) |
 | Pantalla de título|
 
-| | |
-|---|---|
-| ![Inicio de juego](images/captura2.png) | ![Saki, Yuko y Saya](images/captura3.png) |
-| Inicio de juego | Las protagonistas principales: Saki, Yuko y Saya |
 
 ## Qué necesitas
 
