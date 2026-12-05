@@ -8,6 +8,10 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 | ![Pantalla de título](images/captura1.png) |
 | Pantalla de título|
 
+| | |
+|---|---|
+| ![Intro](images/captura2.png) | ![Juego](images/captura3.png) |
+| Intro | Juego |
 
 ## Qué necesitas
 
