@@ -2,11 +2,18 @@
 Traducción completa al castellano del juego *Aleste Gaiden* (Compile, 1990) de MSX2. Este título se incluyó en la edición especial de otoño de *Disc Station*, una publicación mensual en formato de disco editada por Compile. Se trata de una historia derivada de la serie principal (*Aleste* y *Aleste II*), ambientada en una continuidad alternativa. El jugador controla a Raymond Waizen —protagonista del primer juego, quien aquí viste un traje de ninja cibernético— y debe derrocar al superordenador DIA 51 enfrentándose a oleadas de enemigos y jefes, todo ello mientras evita chocar contra sus proyectiles y otros obstáculos.
 
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
+
+## Portada original
+| |
+|---|
+| ![Portada original](images/cover1.jpg) | 
+| Portada original de *Disc Station Special 4* | 
+
 ## Capturas
-| | |
-|---|---|
-| ![Portada original](images/cover1.jpg) | ![Pantalla de título](images/captura1.png) |
-| Portada original de *Disc Station Special 4* | Pantalla de título| 
+| | 
+|---|
+![Pantalla de título](images/captura1.png) |
+Pantalla de título| 
 
 | | |
 |---|---|
