@@ -17,7 +17,7 @@ Muromachi City se encontraba ahora a punto de ser engullida por una enorme torme
 ## Créditos y Atribución
 
 * **Manual original:** *Aleste Gaiden* (MSX2, 1989). Desarrollado y publicado por Compile.
-* **Traducción al español:** Realizada por [@randamhajile](https://github.com) (Versión 1.0 - Diciembre 2026).
+* **Traducción al castellano:** Realizada por [@randamhajile](https://github.com) (Versión 1.0 - Diciembre 2026).
 * **Fuente utilizada:** Manual del juego
 
 ## Fuentes
