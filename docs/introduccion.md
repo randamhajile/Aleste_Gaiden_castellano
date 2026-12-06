@@ -8,6 +8,12 @@ En las inmediaciones de la ciudad de Muromachi —donde se encuentra Dia 51, el 
 
 Tras reducirlos, un examen de sus cuerpos reveló un hecho sorprendente: la parte central de sus cerebros estaba hueca y el tejido neural había quedado destrozado, como si algo se hubiera introducido en sus cerebros y hubiera tomado el control de ellos...
 
+Se dice que una figura que lleva una máscara extraña está acabando con sus oponentes uno tras otro. Algunas personas que presenciaron la aparición de este individuo comentaron que su aspecto se asemejaba al de un «ninja», un tipo de asesino especializado mencionado en los registros históricos. También se ha informado de que esta persona se identificó como «Aleste».
+
+¿Qué está ocurriendo, pues, en estos momentos en la ciudad de Muromachi? ¿Qué es lo que ha dejado a la gente en tal estado de desconcierto? ¿Y quién —o qué— es esa misteriosa figura que se hace llamar «Alesta»?
+
+La ciudad de Muromachi se encontraba ahora al borde de ser engullida por una enorme tormenta que se cernía sobre ella.
+
 ## Créditos y Atribución
 
 * **Manual original:** *Aleste Gaiden* (MSX2, 1989). Desarrollado y publicado por Compile.
