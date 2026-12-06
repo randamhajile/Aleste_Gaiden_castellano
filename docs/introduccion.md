@@ -2,7 +2,7 @@
 
 Esta es una historia ambientada en una Tierra situada en otra dimensión: un relato que tuvo lugar en la época en que Ray Waizen, piloto de la Organización Mundial de Defensa Integrada, se embarcó en el Aleste para luchar contra el DIA51 y las grotescas plantas mutantes que este había generado.
 
-Desde que se produjo un terremoto de gran magnitud —provocado por un único meteorito—, se han venido sucediendo extraños sucesos aquí, en Muromachi City.
+Desde que se produjo un terremoto de gran magnitud —provocado por un único meteorito—, se han venido sucediendo extraños sucesos en Muromachi City.
 
 En las inmediaciones de la ciudad de Muromachi —donde se encuentra «Idea 51», el sistema informático que gestiona el entorno de la ciudad— comenzaron a producirse una serie de incidentes: personas que hasta el día anterior se habían comportado con total normalidad empezaron de repente a actuar de forma descontrolada. La ciudad de Muromachi es una metrópolis con una bioingeniería muy avanzada, y a muchos de sus habitantes se les han sustituido partes del cuerpo —o incluso el cuerpo entero— por componentes cibernéticos. Cuando estas personas se vuelven locas, incluso la Policía Municipal, a pesar de ir plenamente armada, suele tener dificultades para controlar la situación.
 
