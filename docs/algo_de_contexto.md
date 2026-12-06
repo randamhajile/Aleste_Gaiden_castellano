@@ -21,7 +21,7 @@ Datos de las fichas de las bases de datos de MSX (ver fuentes):
 Según las fuentes, el Special 4 contiene los juegos: ***Aleste Gaiden*** (en el primer disco), *Children Wars* (en el segundo disco) y *Thexder* (en el tercer disco). El tercer disco contiene además las demos *J.B.ハロルドの事件簿#3～D.C.コネクション* (J.B. Harold's Case File #3: D.C. Connection), *クリムゾン2* (Crimson 2) y *韋駄天いかせ男* (Idaten Ikase Otoko). 
 
 ## *Aleste Gaiden*
-Compile califica este juego de «shooting ninja» (忍者シューティング アレスタ外伝).
+"Gaiden" significa en japonés "historia alternativa". Este término a veces se usa también para juegos que son *spin-off* de la saga principal. Compile califica este juego de «shooting ninja» (忍者シューティング アレスタ外伝).
 
 ## Fuentes
 - [Disc Station Special 4 - Autumn Edition – Generation MSX](https://generation-msx.nl/software/compile-corporation/disc-station-special-4-autumn-edition/release/1367)
