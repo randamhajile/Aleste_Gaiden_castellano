@@ -18,7 +18,7 @@ Datos de las fichas de las bases de datos de MSX (ver fuentes):
 | Idioma | Japonés |
 | Código de producto | DS=SP4 (precio de venta indicado: 3.880 yenes) |
 
-Según las fuentes, el Special 4 contiene los juegos: ***Aleste Gaiden*** (en el primer disco), *Children Wars* (en el segundo disco) y *Thexder* (en el tercer disco). El tercer disco contiene además las demos JBハロルドシリーズ 3 (J.B. Harold 3), クリムゾン2 (Crimson 2) y 韋駄天いかせ男 (Idaten Ikase Otoko). 
+Según las fuentes, el Special 4 contiene los juegos: ***Aleste Gaiden*** (en el primer disco), *Children Wars* (en el segundo disco) y *Thexder* (en el tercer disco). El tercer disco contiene además las demos *JBハロルドシリーズ 3* (J.B. Harold 3), *クリムゾン2* (Crimson 2) y *韋駄天いかせ男* (Idaten Ikase Otoko). 
 
 ## *Aleste Gaiden*
 Compile califica este juego de «shooting ninja» (忍者シューティング アレスタ外伝).
