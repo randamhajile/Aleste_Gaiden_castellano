@@ -12,7 +12,7 @@ Se dice que una figura que lleva una máscara extraña está acabando con sus op
 
 ¿Qué está ocurriendo, pues, en estos momentos en la ciudad de Muromachi? ¿Qué es lo que ha dejado a la gente en tal estado de desconcierto? ¿Y quién —o qué— es esa misteriosa figura que se hace llamar «Aleste»?
 
-La ciudad de Muromachi se encontraba ahora al borde de ser engullida por una enorme tormenta que se cernía sobre ella.
+La ciudad de Muromachi se encontraba ahora a punto de ser engullida por una enorme tormenta que se cernía sobre ella.
 
 ## Créditos y Atribución
 
