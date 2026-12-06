@@ -3,10 +3,10 @@ Traducción completa al castellano del juego *Aleste Gaiden* (Compile, 1990) de 
 
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
 ## Capturas
-| | 
-|---|
-| ![Pantalla de título](images/captura1.png) |
-| Pantalla de título|
+| | |
+|---|---|
+| ![Pantalla de título](images/captura1.png) | ![Portada original](images/cover1.jpg) |
+| Pantalla de título| Portada original de *Disc Station Special 4* |
 
 | | |
 |---|---|
