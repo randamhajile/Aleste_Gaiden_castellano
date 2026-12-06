@@ -5,8 +5,8 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Capturas
 | | |
 |---|---|
-| ![Pantalla de título](images/captura1.png) | ![Portada original](images/cover1.jpg) |
-| Pantalla de título| Portada original de *Disc Station Special 4* |
+| ![Portada original](images/cover1.jpg) | ![Pantalla de título](images/captura1.png) |
+| Portada original de *Disc Station Special 4* | Pantalla de título| 
 
 | | |
 |---|---|
